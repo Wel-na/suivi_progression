@@ -1,0 +1,180 @@
+/* tout les elements */
+* {
+    overflow: auto;
+}
+
+body {
+    background-color: rgb(143, 207, 250);
+    font-family: Arial, sans-serif;
+    margin: 0;
+}
+/*
+div.container {
+    background-color: white;
+    width: 80%;
+    margin: 30px 10% 80px 10%;
+    min-width: 350px;
+    /*box-shadow: 0px 0x 8px 8px rgba(0, 0, 0, 0.1); */
+    /*box-shadow: 0px 0px 15px 15px rgba(0, 0, 0, 0.5); /* Ombre douce *//*
+} */
+
+
+
+/* --- */
+div.categorie {
+    margin-top: 0;
+    margin-bottom: 0px;
+    overflow: visible;
+    text-align: center;
+}
+
+p.categorie {
+    background-color: black;
+    color: white;
+    display: inline-block;
+    margin-top: -20px;
+    padding: 8px 18px;
+    margin-bottom: 0;
+    font-family: Arial, sans-serif;
+    font-size: 16px;
+    font-weight: bold;
+    
+}
+
+div.contenu {
+    background-color: white;
+    margin: 60px 10% 80px 10%;
+    padding: 0px 30px 30px 30px;
+    min-width: 350px;
+    box-shadow: 0px 0px 15px 15px rgba(0, 0, 0, 0.5); /* Ombre douce */
+    width: 80%;
+    overflow: visible;
+    
+}
+
+h1 {
+    text-align: center;
+    /*background-color: blue;*/
+}
+
+div.separateur {
+    background-color: red;
+    height: 1px; 
+    width: 100px; 
+    margin-left: auto;
+    margin-right: auto;
+}
+
+div.description {
+    /*background-color: blue;*/
+    text-align: center;
+}
+
+p.description {
+    text-align: center;
+    max-width:  600px;
+    /*background-color: yellow;*/
+    display: inline-block;
+    
+}
+
+
+/* Design : image & table */
+div.info {
+    position: relative;
+    background-color: white;
+}
+
+/* Image */
+img.info {
+    text-align: center;
+    width: 100%;
+    display: block;
+    max-height: 400px;
+    min-height: 200px;
+    object-fit: cover;
+}
+
+table.info {
+    position: absolute;
+    bottom: 0;
+    width: 100%;
+    height: 80px;
+    color: wheat;
+    background-color: #6C829DC0;
+}
+
+table.info th {
+    font-size: 16px;
+    vertical-align: bottom;
+    padding-bottom: 4px;
+}
+
+table.info td {
+    text-align: center;
+    font-size: 14px;
+    vertical-align: top;
+}
+
+
+/* Colonnes */
+div.colonne1 {
+    display: inline-block;
+}
+
+div.colonne2 {
+    background-color: yellow;
+    float: right;
+}
+
+div.colonne {
+    width: 45%;
+    margin-top: 20px;
+}
+
+div.colonne h2 {
+    text-align: center;
+    text-transform: uppercase;
+    font-size: 15px;
+    border-bottom: 5px solid #6C829D;
+    padding-bottom: 5px;
+}
+
+/* Amelioration des caracteristiques */
+div.caracteristiques p {
+    font-size: 14px;
+    border: 1px solid #6C829D;
+    text-align: center;
+    padding: 10px 0; 
+    margin-top: 5px;
+    margin-bottom: 0;
+}
+
+/* Amelioration de utilisation */
+table.utilisation p.numero {
+    background-color: #6C829D;
+    color: white;
+    width: 25px;
+    height: 25px;
+    text-align: center;
+    font-size: 14px;
+    font-weight: bold;
+    padding-top: 5px;
+    box-sizing: border-box;
+    border-radius: 50%; 
+    margin: 0;
+}
+
+table.utilisation td {
+    vertical-align: top;
+}
+
+table.utilisation td.preparation_etape {
+    font-size: 14px; 
+    padding-left: 10px;
+    padding-bottom: 10px;
+}
+
+table.utilisation tr {
+    height: 40px;
+}
